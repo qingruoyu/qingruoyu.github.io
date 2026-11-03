@@ -326,7 +326,7 @@
       
       <div class="min-h-0 min-w-0 max-w-prose grow">
         <p>本文档用于搭建一个基于 Hugo 的静态博客，并实现与 GitHub 的自动化部署。后续只需专注于内容创作（编写 Markdown 文件），并通过简单的命令即可发布更新。</p>
-<h1 id="一环境准备" class="relative group">一、环境准备 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%b8%80%e7%8e%af%e5%a2%83%e5%87%86%e5%a4%87" aria-label="锚点">#</a></span></h1><h2 id="1背景说明" class="relative group">1、背景说明 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1%e8%83%8c%e6%99%af%e8%af%b4%e6%98%8e" aria-label="锚点">#</a></span></h2><ul>
+<h2 id="一环境准备" class="relative group">一、环境准备 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%b8%80%e7%8e%af%e5%a2%83%e5%87%86%e5%a4%87" aria-label="锚点">#</a></span></h2><h3 id="1背景说明" class="relative group">1、背景说明 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1%e8%83%8c%e6%99%af%e8%af%b4%e6%98%8e" aria-label="锚点">#</a></span></h3><ul>
 <li>
 <p>Hugo：一款用 Go 语言编写的快速、现代的静态网站生成器。它能将内容源文件（如 Markdown）转换为静态 HTML 和 CSS 文件。静态网站是由固定的 HTML 文件组成，无需数据库支持，加载速度快，安全性高，非常适合博客和个人站点。</p>
 </li>
@@ -334,7 +334,7 @@
 <p>GitHub Pages：GitHub 提供的一项服务，允许用户通过仓库托管静态网页，实现外网访问。</p>
 </li>
 </ul>
-<h2 id="2前置工具安装" class="relative group">2、前置工具安装 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e5%89%8d%e7%bd%ae%e5%b7%a5%e5%85%b7%e5%ae%89%e8%a3%85" aria-label="锚点">#</a></span></h2><p>在正式创建网站前，请确保本地环境已安装以下工具：</p>
+<h3 id="2前置工具安装" class="relative group">2、前置工具安装 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e5%89%8d%e7%bd%ae%e5%b7%a5%e5%85%b7%e5%ae%89%e8%a3%85" aria-label="锚点">#</a></span></h3><p>在正式创建网站前，请确保本地环境已安装以下工具：</p>
 <ul>
 <li>
 <p>Git：版本控制工具，用于管理代码和同步到 GitHub。可下载<a href="https://git-scm.com/install/windows" target="_blank" rel="noreferrer">Git for Windows版本</a>。</p>
@@ -343,13 +343,13 @@
 <p>Hugo：下载 <a href="https://github.com/gohugoio/hugo/releases" target="_blank" rel="noreferrer">Windows 版本的二进制文件</a>（推荐下载包含 Sass/SCSS 支持的 extended 版本，如 hugo_extended_x.x.x_windows-amd64.zip），并将其解压路径添加到系统的 Path 环境变量中，以便在终端全局调用。</p>
 </li>
 </ul>
-<h1 id="二git-与-github-环境配置" class="relative group">二、Git 与 GitHub 环境配置 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%ba%8cgit-%e4%b8%8e-github-%e7%8e%af%e5%a2%83%e9%85%8d%e7%bd%ae" aria-label="锚点">#</a></span></h1><h2 id="1git-基础配置" class="relative group">1、Git 基础配置 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1git-%e5%9f%ba%e7%a1%80%e9%85%8d%e7%bd%ae" aria-label="锚点">#</a></span></h2><p>安装 Git 后，在 Windows 系统上打开 Git Bash，执行以下命令设置全局用户名和邮箱：</p>
+<h2 id="二git-与-github-环境配置" class="relative group">二、Git 与 GitHub 环境配置 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%ba%8cgit-%e4%b8%8e-github-%e7%8e%af%e5%a2%83%e9%85%8d%e7%bd%ae" aria-label="锚点">#</a></span></h2><h3 id="1git-基础配置" class="relative group">1、Git 基础配置 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1git-%e5%9f%ba%e7%a1%80%e9%85%8d%e7%bd%ae" aria-label="锚点">#</a></span></h3><p>安装 Git 后，在 Windows 系统上打开 Git Bash，执行以下命令设置全局用户名和邮箱：</p>
 <pre tabindex="0"><code class="language-git" data-lang="git">git config --global user.name &#39;用户名&#39;
 git config --global user.email &#39;登录邮箱&#39;
 </code></pre><ul>
 <li>提示：可通过<code> git config --list</code> 查看当前所有配置。</li>
 </ul>
-<h2 id="2配置-ssh-密钥" class="relative group">2、配置 SSH 密钥 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e9%85%8d%e7%bd%ae-ssh-%e5%af%86%e9%92%a5" aria-label="锚点">#</a></span></h2><p>为了实现本地仓库与 GitHub 的免密通信，需要生成并配置 SSH 密钥对：</p>
+<h3 id="2配置-ssh-密钥" class="relative group">2、配置 SSH 密钥 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e9%85%8d%e7%bd%ae-ssh-%e5%af%86%e9%92%a5" aria-label="锚点">#</a></span></h3><p>为了实现本地仓库与 GitHub 的免密通信，需要生成并配置 SSH 密钥对：</p>
 <ol>
 <li>
 <p>生成密钥：在终端执行 <code>ssh-keygen -t rsa -C &quot;登录邮箱&quot;</code>。</p>
@@ -364,7 +364,7 @@ git config --global user.email &#39;登录邮箱&#39;
 <p>测试连接：终端执行 <code>ssh -T git@github.com</code>。若出现欢迎提示信息，则代表连接成功。</p>
 </li>
 </ol>
-<h2 id="3常见连接问题排查-debug" class="relative group">3、常见连接问题排查 (Debug) <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#3%e5%b8%b8%e8%a7%81%e8%bf%9e%e6%8e%a5%e9%97%ae%e9%a2%98%e6%8e%92%e6%9f%a5-debug" aria-label="锚点">#</a></span></h2><p>如果在连接时出现 <code>ssh: connect to host github.com Port 22: Connection refused</code> 错误，通常是因为网络端口限制。需要在 ~/.ssh/ 目录下创建或修改 config 文件，添加以下内容以强制使用 Port 443：</p>
+<h3 id="3常见连接问题排查-debug" class="relative group">3、常见连接问题排查 (Debug) <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#3%e5%b8%b8%e8%a7%81%e8%bf%9e%e6%8e%a5%e9%97%ae%e9%a2%98%e6%8e%92%e6%9f%a5-debug" aria-label="锚点">#</a></span></h3><p>如果在连接时出现 <code>ssh: connect to host github.com Port 22: Connection refused</code> 错误，通常是因为网络端口限制。需要在 ~/.ssh/ 目录下创建或修改 config 文件，添加以下内容以强制使用 Port 443：</p>
 <blockquote>
 <p><a href="https://www.cnblogs.com/Archer314/p/14641310.html" target="_blank" rel="noreferrer">参考链接1</a>，<a href="https://blog.csdn.net/s740556472/article/details/80318886" target="_blank" rel="noreferrer">参考链接2</a></p>
 </blockquote>
@@ -374,13 +374,13 @@ Hostname ssh.github.com
 PreferredAuthentications publickey  
 IdentityFile ~/.ssh/id_rsa  
 Port 443
-</code></pre><h1 id="三hugo-网站创建与本地开发" class="relative group">三、Hugo 网站创建与本地开发 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%b8%89hugo-%e7%bd%91%e7%ab%99%e5%88%9b%e5%bb%ba%e4%b8%8e%e6%9c%ac%e5%9c%b0%e5%bc%80%e5%8f%91" aria-label="锚点">#</a></span></h1><h2 id="1初始化项目" class="relative group">1、初始化项目 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1%e5%88%9d%e5%a7%8b%e5%8c%96%e9%a1%b9%e7%9b%ae" aria-label="锚点">#</a></span></h2><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-PowerShell" data-lang="PowerShell"><span class="line"><span class="cl"><span class="c"># 创建一个名为BBlog的项目</span>
+</code></pre><h2 id="三hugo-网站创建与本地开发" class="relative group">三、Hugo 网站创建与本地开发 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e4%b8%89hugo-%e7%bd%91%e7%ab%99%e5%88%9b%e5%bb%ba%e4%b8%8e%e6%9c%ac%e5%9c%b0%e5%bc%80%e5%8f%91" aria-label="锚点">#</a></span></h2><h3 id="1初始化项目" class="relative group">1、初始化项目 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#1%e5%88%9d%e5%a7%8b%e5%8c%96%e9%a1%b9%e7%9b%ae" aria-label="锚点">#</a></span></h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-PowerShell" data-lang="PowerShell"><span class="line"><span class="cl"><span class="c"># 创建一个名为BBlog的项目</span>
 </span></span><span class="line"><span class="cl"><span class="n">hugo</span> <span class="n">new</span> <span class="n">site</span> <span class="n">BBlog</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c"># 进入项目目录，并初始化本地仓库。</span>
 </span></span><span class="line"><span class="cl"><span class="nb">cd </span><span class="n">BBlog</span> 
 </span></span><span class="line"><span class="cl"><span class="n">git</span> <span class="n">init</span>
-</span></span></code></pre></div><h2 id="2集成主题" class="relative group">2、集成主题 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e9%9b%86%e6%88%90%e4%b8%bb%e9%a2%98" aria-label="锚点">#</a></span></h2><p>Hugo拥有丰富的主题生态，本次选用一款功能丰富且易于定制的主题——Congo。</p>
+</span></span></code></pre></div><h3 id="2集成主题" class="relative group">2、集成主题 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#2%e9%9b%86%e6%88%90%e4%b8%bb%e9%a2%98" aria-label="锚点">#</a></span></h3><p>Hugo拥有丰富的主题生态，本次选用一款功能丰富且易于定制的主题——Congo。</p>
 <ol>
 <li>通过Git下载主题</li>
 </ol>
@@ -401,7 +401,7 @@ Port 443
 </ul>
 </li>
 </ol>
-<h2 id="3本地预览与构建" class="relative group">3、本地预览与构建 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#3%e6%9c%ac%e5%9c%b0%e9%a2%84%e8%a7%88%e4%b8%8e%e6%9e%84%e5%bb%ba" aria-label="锚点">#</a></span></h2><ul>
+<h3 id="3本地预览与构建" class="relative group">3、本地预览与构建 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#3%e6%9c%ac%e5%9c%b0%e9%a2%84%e8%a7%88%e4%b8%8e%e6%9e%84%e5%bb%ba" aria-label="锚点">#</a></span></h3><ul>
 <li>
 <p>实时预览：在项目根目录执行 <code>hugo serve</code>。终端会显示本地访问地址（通常是 http://localhost:1313），浏览器打开即可实时查看网站效果。</p>
 </li>
@@ -409,14 +409,14 @@ Port 443
 <p>生成静态文件：执行 <code>hugo --buildDrafts</code>。该命令会在项目根目录下生成 <code>public</code> 文件夹，里面包含了所有可供发布的静态 HTML 文件。</p>
 </li>
 </ul>
-<h2 id="4部署到-github" class="relative group">4、部署到 GitHub <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#4%e9%83%a8%e7%bd%b2%e5%88%b0-github" aria-label="锚点">#</a></span></h2><h3 id="41-关联远端仓库" class="relative group">4.1 关联远端仓库 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#41-%e5%85%b3%e8%81%94%e8%bf%9c%e7%ab%af%e4%bb%93%e5%ba%93" aria-label="锚点">#</a></span></h3><p><strong>在 GitHub 上创建一个新的空仓库，命名为 <code>“Github用户名”.github.io</code>。</strong></p>
+<h3 id="4部署到-github" class="relative group">4、部署到 GitHub <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#4%e9%83%a8%e7%bd%b2%e5%88%b0-github" aria-label="锚点">#</a></span></h3><h4 id="41-关联远端仓库" class="relative group">4.1 关联远端仓库 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#41-%e5%85%b3%e8%81%94%e8%bf%9c%e7%ab%af%e4%bb%93%e5%ba%93" aria-label="锚点">#</a></span></h4><p><strong>在 GitHub 上创建一个新的空仓库，命名为 <code>“Github用户名”.github.io</code>。</strong></p>
 <p>关联仓库：在本地 public 目录下执行以下命令：</p>
 <pre tabindex="0"><code>git init
 git remote add origin &lt;项目ssh地址&gt;
 </code></pre><blockquote>
 <p>注意：GitHub 的默认分支已从 master 改为 main。若需切换分支名，可执行 git branch -m master main。</p>
 </blockquote>
-<h3 id="42-首次推送与日常更新" class="relative group">4.2 首次推送与日常更新 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#42-%e9%a6%96%e6%ac%a1%e6%8e%a8%e9%80%81%e4%b8%8e%e6%97%a5%e5%b8%b8%e6%9b%b4%e6%96%b0" aria-label="锚点">#</a></span></h3><p>首次推送：</p>
+<h4 id="42-首次推送与日常更新" class="relative group">4.2 首次推送与日常更新 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#42-%e9%a6%96%e6%ac%a1%e6%8e%a8%e9%80%81%e4%b8%8e%e6%97%a5%e5%b8%b8%e6%9b%b4%e6%96%b0" aria-label="锚点">#</a></span></h4><p>首次推送：</p>
 <pre tabindex="0"><code>git add .
 git commit -m &#34;Initial commit&#34;
 git push -u origin main
@@ -436,10 +436,10 @@ git push -u origin main
 </ol>
 </li>
 </ul>
-<h2 id="5-主题配置与更新" class="relative group">5、 主题配置与更新 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#5-%e4%b8%bb%e9%a2%98%e9%85%8d%e7%bd%ae%e4%b8%8e%e6%9b%b4%e6%96%b0" aria-label="锚点">#</a></span></h2><p>Congo 主题的详细配置参考作者的<a href="https://jpanther.github.io/congo/docs/installation/" target="_blank" rel="noreferrer">Demo文档</a></p>
+<h3 id="5-主题配置与更新" class="relative group">5、 主题配置与更新 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#5-%e4%b8%bb%e9%a2%98%e9%85%8d%e7%bd%ae%e4%b8%8e%e6%9b%b4%e6%96%b0" aria-label="锚点">#</a></span></h3><p>Congo 主题的详细配置参考作者的<a href="https://jpanther.github.io/congo/docs/installation/" target="_blank" rel="noreferrer">Demo文档</a></p>
 <p>当 Congo 主题有新版本发布时，可在项目根目录执行以下命令更新主题 submodule：</p>
 <p><code>git submodule update --remote --merge</code></p>
-<h1 id="四个人网站demo" class="relative group">四、个人网站Demo <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%9b%9b%e4%b8%aa%e4%ba%ba%e7%bd%91%e7%ab%99demo" aria-label="锚点">#</a></span></h1><p><a href="https://qingruoyu.github.io/" target="_blank" rel="noreferrer">https://qingruoyu.github.io/</a></p>
+<h2 id="四个人网站demo" class="relative group">四、个人网站Demo <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%9b%9b%e4%b8%aa%e4%ba%ba%e7%bd%91%e7%ab%99demo" aria-label="锚点">#</a></span></h2><p><a href="https://qingruoyu.github.io/" target="_blank" rel="noreferrer">https://qingruoyu.github.io/</a></p>
 
       </div>
     </section>
